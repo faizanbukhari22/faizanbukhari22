@@ -159,33 +159,33 @@ AI powered software engineer building agentic systems (LangChain, LangGraph, MCP
 <!-- TRENDING:START -->
 | # | Repository | Stars | Language | Description |
 |---|---|---|---|---|
-| 1 | [ItsNotRexed/Leonida](https://github.com/ItsNotRexed/Leonida) | 23,694 | Python | Leonida Is A Native PC Recompilation Of The Xbox Version Of Grand Theft Auto 6 |
-| 2 | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | 2,932 | Rust | Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or R… |
-| 3 | [bookwjitchieni1986/blender-ai-mcp-addon](https://github.com/bookwjitchieni1986/blender-ai-mcp-addon) | 2,763 | - | AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent… |
-| 4 | [iamajmeena/neonclipping](https://github.com/iamajmeena/neonclipping) | 2,272 | Python | Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clip… |
-| 5 | [omonkeyz/xbox-emulator](https://github.com/omonkeyz/xbox-emulator) | 1,553 | Rust | Progress notes for running Xbox Series X-S builds on PC (TomBox + rage9) |
-| 6 | [R0Y00/Xbox2Windows](https://github.com/R0Y00/Xbox2Windows) | 1,428 | Python | Static recompilation research for Xbox Series X-S software on x64 Windows, with… |
-| 7 | [AFK-surf/xnulinux](https://github.com/AFK-surf/xnulinux) | 1,390 | Objective-C++ | XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux) |
-| 8 | [Lemxy/WinRust](https://github.com/Lemxy/WinRust) | 1,337 | Rust | Windows shell replacement in Rust: taskbar, file manager, NTFS search, task man… |
-| 9 | [os6/nospeaker](https://github.com/os6/nospeaker) | 1,135 | Swift | make your macbook's trackpad talk using its haptic motor |
-| 10 | [leanprover-community/riemann-hypothesis](https://github.com/leanprover-community/riemann-hypothesis) | 787 | Lean | Independent Comparator setup for the Lean formalization of the Riemann Hypothes… |
+| 1 | [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) | 10,585 | Rust | VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X… |
+| 2 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | 4,070 | Python | Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch… |
+| 3 | [nexu-io/opengame](https://github.com/nexu-io/opengame) | 4,051 | TypeScript | The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 2… |
+| 4 | [Reukix/Reloc](https://github.com/Reukix/Reloc) | 3,956 | Swift | iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA) |
+| 5 | [fxceless/victory-fork](https://github.com/fxceless/victory-fork) | 3,398 | Rust | Work-in-progress fork of VIctory: getting an Xbox Series title to render and ru… |
+| 6 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | 3,105 | Python | f*ck_data_brokers.py is a free, open-source Python script that sends opt-out an… |
+| 7 | [Leaf82770/windows-mica-backdrop-customizer](https://github.com/Leaf82770/windows-mica-backdrop-customizer) | 1,970 | C# | Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop eff… |
+| 8 | [quartzdev666/windows-pdf-editor](https://github.com/quartzdev666/windows-pdf-editor) | 1,933 | Python | Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and… |
+| 9 | [hollow-445/windows-keyboard-manager](https://github.com/hollow-445/windows-keyboard-manager) | 1,826 | Haskell | Free open-source keyboard remapping software for Windows with custom layouts, p… |
+| 10 | [ZigZagBoi1/ScarlettPort](https://github.com/ZigZagBoi1/ScarlettPort) | 1,807 | Rust | Native PC port layer for an Xbox Series X-S title: the game's x64 code runs on… |
 <!-- TRENDING:END -->
 
 ## ⚡ RADAR — AI TOOLS &amp; CLAUDE SKILLS WORTH EXPLORING
 
 <!-- NEWS:START -->
-- **[JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video)** (12,567★) — Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Brea…
-- **[erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)** (8,577★) — Rewrite your whole app in Rust, one piece at a time, checked against the original's recorded behavi…
-- **[mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork)** (7,031★) — The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.
-- **[vercel-labs/ui](https://github.com/vercel-labs/ui)** (6,691★) — A library of behaviors for agents to build the next generation of user interfaces.
-- **[qybaihe/bla](https://github.com/qybaihe/bla)** (6,480★) — 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS…
-- **[haydenschmitty/floorplan](https://github.com/haydenschmitty/floorplan)** (6,400★) — See how your app actually fits together. An interactive, plain-English map of your codebase, drawn…
-- **[KKKKhazix/agent-autoloop](https://github.com/KKKKhazix/agent-autoloop)** (6,382★) — 让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。
-- **[expo/exact](https://github.com/expo/exact)** (4,953★) — Write an app once. It runs natively on the web, macOS, iOS, and Linux, and an AI agent can build it…
+- **[erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)** (11,958★) — Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with Ty…
+- **[ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)** (9,349★) — Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux…
+- **[KKKKhazix/agent-autoloop](https://github.com/KKKKhazix/agent-autoloop)** (6,910★) — 让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。
+- **[XinaTian/MROffice](https://github.com/XinaTian/MROffice)** (6,038★) — MR Office — the open-source editors of the AI office suite closest to Microsoft Office: documents,…
+- **[expo/exact](https://github.com/expo/exact)** (5,390★) — Agent Native, Rust based, high performance way to build apps on web, iOS, macOS, Android, Linux and…
+- **[EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)** (5,078★) — Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with…
+- **[nexu-io/opengame](https://github.com/nexu-io/opengame)** (4,051★) — The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Cl…
+- **[caru-ini/stack-diagram](https://github.com/caru-ini/stack-diagram)** (3,007★) — Agent skill: describe your stack in a sentence, get an architecture diagram with official logos
 <!-- NEWS:END -->
 
 <!-- UPDATED:START -->
-_Last refreshed 2026-11-23 (UTC) · automated weekly_
+_Last refreshed 2026-11-30 (UTC) · automated weekly_
 <!-- UPDATED:END -->
 
 <div align="center">
