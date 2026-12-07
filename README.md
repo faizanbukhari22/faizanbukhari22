@@ -159,33 +159,33 @@ AI powered software engineer building agentic systems (LangChain, LangGraph, MCP
 <!-- TRENDING:START -->
 | # | Repository | Stars | Language | Description |
 |---|---|---|---|---|
-| 1 | [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) | 10,585 | Rust | VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X… |
-| 2 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | 4,070 | Python | Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch… |
-| 3 | [nexu-io/opengame](https://github.com/nexu-io/opengame) | 4,051 | TypeScript | The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 2… |
-| 4 | [Reukix/Reloc](https://github.com/Reukix/Reloc) | 3,956 | Swift | iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA) |
-| 5 | [fxceless/victory-fork](https://github.com/fxceless/victory-fork) | 3,398 | Rust | Work-in-progress fork of VIctory: getting an Xbox Series title to render and ru… |
-| 6 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | 3,105 | Python | f*ck_data_brokers.py is a free, open-source Python script that sends opt-out an… |
-| 7 | [Leaf82770/windows-mica-backdrop-customizer](https://github.com/Leaf82770/windows-mica-backdrop-customizer) | 1,970 | C# | Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop eff… |
-| 8 | [quartzdev666/windows-pdf-editor](https://github.com/quartzdev666/windows-pdf-editor) | 1,933 | Python | Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and… |
-| 9 | [hollow-445/windows-keyboard-manager](https://github.com/hollow-445/windows-keyboard-manager) | 1,826 | Haskell | Free open-source keyboard remapping software for Windows with custom layouts, p… |
-| 10 | [ZigZagBoi1/ScarlettPort](https://github.com/ZigZagBoi1/ScarlettPort) | 1,807 | Rust | Native PC port layer for an Xbox Series X-S title: the game's x64 code runs on… |
+| 1 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 12,467 | Rust | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep m… |
+| 2 | [larpcity/larp](https://github.com/larpcity/larp) | 8,573 | HLSL | larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility… |
+| 3 | [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | 4,924 | C++ | Run macOS applications on your Windows desktop, with a background runtime and i… |
+| 4 | [openai/mcpfs](https://github.com/openai/mcpfs) | 2,900 | Rust | MCP Filesystem Tools |
+| 5 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | 2,065 | JavaScript | Game-Anything: Play Games. Learn Anything |
+| 6 | [luka0x12/Lyra](https://github.com/luka0x12/Lyra) | 1,797 | Python | A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens u… |
+| 7 | [okimesem1983/blender-ai-mcp-addon](https://github.com/okimesem1983/blender-ai-mcp-addon) | 1,584 | - | AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent… |
+| 8 | [xikhar/pixelcore](https://github.com/xikhar/pixelcore) | 1,386 | JavaScript | An Agent Skill for making pixel art games and animations |
+| 9 | [paipiange/uncensored-nsfw-ai-zh](https://github.com/paipiange/uncensored-nsfw-ai-zh) | 1,349 | HTML | 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+） |
+| 10 | [seeARMS/keystone](https://github.com/seeARMS/keystone) | 1,286 | Python | A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English… |
 <!-- TRENDING:END -->
 
 ## ⚡ RADAR — AI TOOLS &amp; CLAUDE SKILLS WORTH EXPLORING
 
 <!-- NEWS:START -->
-- **[erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)** (11,958★) — Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with Ty…
-- **[ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)** (9,349★) — Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux…
-- **[KKKKhazix/agent-autoloop](https://github.com/KKKKhazix/agent-autoloop)** (6,910★) — 让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。
-- **[XinaTian/MROffice](https://github.com/XinaTian/MROffice)** (6,038★) — MR Office — the open-source editors of the AI office suite closest to Microsoft Office: documents,…
-- **[expo/exact](https://github.com/expo/exact)** (5,390★) — Agent Native, Rust based, high performance way to build apps on web, iOS, macOS, Android, Linux and…
-- **[EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)** (5,078★) — Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with…
-- **[nexu-io/opengame](https://github.com/nexu-io/opengame)** (4,051★) — The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Cl…
-- **[caru-ini/stack-diagram](https://github.com/caru-ini/stack-diagram)** (3,007★) — Agent skill: describe your stack in a sentence, get an architecture diagram with official logos
+- **[erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)** (14,892★) — Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with Ty…
+- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** (12,467★) — A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI,…
+- **[EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)** (6,933★) — Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with…
+- **[simplexai-labs/linger](https://github.com/simplexai-labs/linger)** (6,339★) — Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s gri…
+- **[nexu-io/opengame](https://github.com/nexu-io/opengame)** (6,021★) — The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Cl…
+- **[microsoft/FreeHand](https://github.com/microsoft/FreeHand)** (5,252★) — An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a conte…
+- **[DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill)** (5,168★) — 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-r…
+- **[XinaTian/MROffice](https://github.com/XinaTian/MROffice)** (5,098★) — MR Office is now part of MRNote → github.com/mrnote-ai/MRNote. The open-source editors closest to M…
 <!-- NEWS:END -->
 
 <!-- UPDATED:START -->
-_Last refreshed 2026-11-30 (UTC) · automated weekly_
+_Last refreshed 2026-12-07 (UTC) · automated weekly_
 <!-- UPDATED:END -->
 
 <div align="center">
