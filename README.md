@@ -159,33 +159,33 @@ AI powered software engineer building agentic systems (LangChain, LangGraph, MCP
 <!-- TRENDING:START -->
 | # | Repository | Stars | Language | Description |
 |---|---|---|---|---|
-| 1 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 12,467 | Rust | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep m… |
-| 2 | [larpcity/larp](https://github.com/larpcity/larp) | 8,573 | HLSL | larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility… |
-| 3 | [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | 4,924 | C++ | Run macOS applications on your Windows desktop, with a background runtime and i… |
-| 4 | [openai/mcpfs](https://github.com/openai/mcpfs) | 2,900 | Rust | MCP Filesystem Tools |
-| 5 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | 2,065 | JavaScript | Game-Anything: Play Games. Learn Anything |
-| 6 | [luka0x12/Lyra](https://github.com/luka0x12/Lyra) | 1,797 | Python | A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens u… |
-| 7 | [okimesem1983/blender-ai-mcp-addon](https://github.com/okimesem1983/blender-ai-mcp-addon) | 1,584 | - | AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent… |
-| 8 | [xikhar/pixelcore](https://github.com/xikhar/pixelcore) | 1,386 | JavaScript | An Agent Skill for making pixel art games and animations |
-| 9 | [paipiange/uncensored-nsfw-ai-zh](https://github.com/paipiange/uncensored-nsfw-ai-zh) | 1,349 | HTML | 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+） |
-| 10 | [seeARMS/keystone](https://github.com/seeARMS/keystone) | 1,286 | Python | A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English… |
+| 1 | [tiann/iDroid](https://github.com/tiann/iDroid) | 12,954 | C++ | Open an app. You're in iOS. |
+| 2 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | 6,632 | Python | Your own uncensored AI on your computer or phone. One command checks your devic… |
+| 3 | [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) | 4,583 | Python | Curated list of awesome Claude trading resources. |
+| 4 | [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) | 3,886 | Python | The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python f… |
+| 5 | [anshpay/simbox](https://github.com/anshpay/simbox) | 3,343 | Python | Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS… |
+| 6 | [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) | 3,306 | TypeScript | LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台 |
+| 7 | [QwenLM/Qwen-SVG](https://github.com/QwenLM/Qwen-SVG) | 3,253 | - |  |
+| 8 | [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) | 2,848 | Python | Curated factory of every free AI API : 89 verified providers, 458 free models &… |
+| 9 | [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | 2,408 | Python | ACE Music V1 Flash: text to whole songs on your own computer, streamed faster t… |
+| 10 | [anomalyco/blood](https://github.com/anomalyco/blood) | 1,849 | - | A safe systems programming language with zero unsafe, typed effects, value sema… |
 <!-- TRENDING:END -->
 
 ## ⚡ RADAR — AI TOOLS &amp; CLAUDE SKILLS WORTH EXPLORING
 
 <!-- NEWS:START -->
-- **[erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)** (14,892★) — Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with Ty…
-- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** (12,467★) — A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI,…
-- **[EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)** (6,933★) — Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with…
-- **[simplexai-labs/linger](https://github.com/simplexai-labs/linger)** (6,339★) — Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s gri…
-- **[nexu-io/opengame](https://github.com/nexu-io/opengame)** (6,021★) — The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Cl…
-- **[microsoft/FreeHand](https://github.com/microsoft/FreeHand)** (5,252★) — An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a conte…
-- **[DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill)** (5,168★) — 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-r…
-- **[XinaTian/MROffice](https://github.com/XinaTian/MROffice)** (5,098★) — MR Office is now part of MRNote → github.com/mrnote-ai/MRNote. The open-source editors closest to M…
+- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** (26,116★) — A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender…
+- **[erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)** (16,761★) — Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with Ty…
+- **[microsoft/FreeHand](https://github.com/microsoft/FreeHand)** (11,793★) — The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontie…
+- **[gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)** (7,876★) — f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests…
+- **[EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)** (7,579★) — Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in…
+- **[HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything)** (7,364★) — Game-Anything: Play Games. Learn Anything
+- **[nexu-io/opengame](https://github.com/nexu-io/opengame)** (6,907★) — The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Cl…
+- **[INK-Q/agy-fast](https://github.com/INK-Q/agy-fast)** (5,645★) — Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%)…
 <!-- NEWS:END -->
 
 <!-- UPDATED:START -->
-_Last refreshed 2026-12-07 (UTC) · automated weekly_
+_Last refreshed 2026-12-14 (UTC) · automated weekly_
 <!-- UPDATED:END -->
 
 <div align="center">
